@@ -1,0 +1,26 @@
+# Ambiente Virtual
+
+/venv
+
+# Arquivos auxiliares do LaTeX
+*.aux
+*.fdb_latexmk
+*.fls
+*.log
+*.out
+*.toc
+*.synctex.gz
+*.bbl
+*.blg
+*.bcf
+*.run.xml
+*.nav
+*.snm
+*.vrb
+*.xdv
+
+# Python
+
+*__pycache__
+*__init__.py
+data/
