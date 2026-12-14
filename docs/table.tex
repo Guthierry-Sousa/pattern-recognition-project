@@ -1,0 +1,83 @@
+
+\documentclass[12pt,a4paper]{article}
+
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[brazil]{babel}
+\usepackage{geometry}
+\usepackage{booktabs}
+\usepackage{graphicx}
+\usepackage{float}
+\usepackage{hyperref}
+\usepackage{enumitem}
+
+\geometry{margin=2.5cm}
+\hypersetup{
+    colorlinks=true,
+    linkcolor=blue,
+    urlcolor=blue,
+    citecolor=blue
+}
+
+\title{Resultado Geral}
+\author{Reconhecimento de Padrões}
+\date{\today}
+
+\begin{document}
+
+\maketitle
+
+\begin{table}[htbp]
+\centering
+\small
+\caption{Comparação geral dos resultados por conjunto de features.}
+\label{tab:resultados-gerais}
+\begin{tabular}{llccccc}
+\toprule
+Features & Modelo & Val. PR-AUC & Teste PR-AUC & ROC-AUC & F1 & Acurácia \\
+\midrule
+
+\multicolumn{7}{l}{\emph{Features individuais}} \\
+Individual & Regressão Logística & 0,461 $\pm$ 0,048 & 0,508 & 0,877 & 0,596 & 0,915 \\
+Individual & SVM & 0,343 $\pm$ 0,028 & 0,432 & 0,851 & 0,518 & 0,885 \\
+Individual & Random Forest & 0,587 $\pm$ 0,036 & 0,560 & 0,882 & 0,537 & 0,913 \\
+Individual & XGBoost & 0,610 $\pm$ 0,031 & 0,645 & 0,903 & 0,606 & 0,922 \\
+Individual & MLP-1 & 0,530 $\pm$ 0,012 & 0,635 $\pm$ 0,007 & 0,899 & 0,585 & 0,903 \\
+Individual & MLP-2 & 0,529 $\pm$ 0,013 & 0,626 $\pm$ 0,014 & 0,899 & 0,593 & 0,917 \\
+Individual & MLP-3 & 0,538 $\pm$ 0,005 & 0,640 $\pm$ 0,007 & 0,904 & 0,603 & 0,914 \\
+Individual & GraphSAGE & 0,606 $\pm$ 0,013 & 0,636 $\pm$ 0,036 & 0,889 & 0,619 & 0,924 \\
+
+\midrule
+\multicolumn{7}{l}{\emph{Features individuais + estruturais}} \\
+Ind. + Estrut. & Regressão Logística & 0,458 $\pm$ 0,048 & 0,505 & 0,876 & 0,557 & 0,902 \\
+Ind. + Estrut. & SVM & 0,341 $\pm$ 0,024 & 0,431 & 0,851 & 0,522 & 0,892 \\
+Ind. + Estrut. & Random Forest & 0,584 $\pm$ 0,032 & 0,556 & 0,887 & 0,577 & 0,916 \\
+Ind. + Estrut. & XGBoost & 0,604 $\pm$ 0,034 & 0,633 & 0,894 & 0,587 & 0,913 \\
+Ind. + Estrut. & MLP-1 & 0,527 $\pm$ 0,006 & 0,631 $\pm$ 0,009 & 0,904 & 0,595 & 0,912 \\
+Ind. + Estrut. & MLP-2 & 0,534 $\pm$ 0,014 & 0,613 $\pm$ 0,015 & 0,903 & 0,585 & 0,906 \\
+Ind. + Estrut. & MLP-3 & 0,544 $\pm$ 0,009 & 0,633 $\pm$ 0,011 & 0,903 & 0,600 & 0,916 \\
+
+\midrule
+\multicolumn{7}{l}{\emph{Features individuais + vizinhança}} \\
+Ind. + Vizinhança & Regressão Logística & 0,494 $\pm$ 0,050 & 0,518 & 0,882 & 0,533 & 0,902 \\
+Ind. + Vizinhança & SVM & 0,358 $\pm$ 0,035 & 0,438 & 0,851 & 0,431 & 0,867 \\
+Ind. + Vizinhança & Random Forest & 0,619 $\pm$ 0,042 & 0,597 & 0,913 & 0,640 & 0,925 \\
+Ind. + Vizinhança & XGBoost & 0,643 $\pm$ 0,056 & 0,606 & 0,902 & 0,617 & 0,929 \\
+Ind. + Vizinhança & MLP-1 & 0,616 $\pm$ 0,004 & 0,634 $\pm$ 0,004 & 0,901 & 0,607 & 0,928 \\
+Ind. + Vizinhança & MLP-2 & 0,617 $\pm$ 0,006 & 0,631 $\pm$ 0,007 & 0,899 & 0,594 & 0,919 \\
+Ind. + Vizinhança & MLP-3 & 0,618 $\pm$ 0,003 & 0,640 $\pm$ 0,006 & 0,901 & 0,594 & 0,925 \\
+
+\midrule
+\multicolumn{7}{l}{\emph{Features individuais + estruturais + vizinhança}} \\
+Todas & Regressão Logística & 0,491 $\pm$ 0,050 & 0,516 & 0,882 & 0,500 & 0,902 \\
+Todas & SVM & 0,358 $\pm$ 0,033 & 0,441 & 0,851 & 0,439 & 0,872 \\
+Todas & Random Forest & 0,623 $\pm$ 0,037 & 0,579 & 0,903 & 0,578 & 0,925 \\
+Todas & XGBoost & 0,645 $\pm$ 0,060 & 0,622 & 0,909 & 0,633 & 0,929 \\
+Todas & MLP-1 & 0,613 $\pm$ 0,005 & 0,631 $\pm$ 0,007 & 0,899 & 0,610 & 0,923 \\
+Todas & MLP-2 & 0,611 $\pm$ 0,012 & 0,620 $\pm$ 0,012 & 0,896 & 0,610 & 0,932 \\
+Todas & MLP-3 & 0,623 $\pm$ 0,007 & 0,648 $\pm$ 0,004 & 0,903 & 0,595 & 0,924 \\
+
+\bottomrule
+\end{tabular}
+\end{table}
+\end{document}
