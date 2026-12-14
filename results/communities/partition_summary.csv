@@ -1,0 +1,4 @@
+algorithm,seconds_mean,seconds_std,n_communities_mean,n_communities_std,n_comm_size_ge10_mean,n_comm_size_ge10_std,largest_share_mean,largest_share_std,modularity_mean,modularity_std,nmi_labels_mean,nmi_labels_std,ari_labels_mean,ari_labels_std
+label_propagation,3.544,1.32,38.0,1.0,25.667,1.528,0.569,0.023,0.552,0.005,0.128,0.001,0.115,0.006
+leiden,18.439,3.097,21.0,1.732,15.333,0.577,0.235,0.006,0.637,0.0,0.087,0.001,0.012,0.001
+louvain,2.987,0.894,23.0,2.646,17.333,0.577,0.24,0.006,0.635,0.0,0.087,0.002,0.013,0.002
