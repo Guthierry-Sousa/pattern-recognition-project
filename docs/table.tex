@@ -32,6 +32,7 @@
 \small
 \caption{Comparação geral dos resultados por conjunto de features.}
 \label{tab:resultados-gerais}
+\resizebox{\textwidth}{!}{%
 \begin{tabular}{llccccc}
 \toprule
 Features & Modelo & Val. PR-AUC & Teste PR-AUC & ROC-AUC & F1 & Acurácia \\
@@ -78,6 +79,7 @@ Todas & MLP-2 & 0,611 $\pm$ 0,012 & 0,620 $\pm$ 0,012 & 0,896 & 0,610 & 0,932 \\
 Todas & MLP-3 & 0,623 $\pm$ 0,007 & 0,648 $\pm$ 0,004 & 0,903 & 0,595 & 0,924 \\
 
 \bottomrule
-\end{tabular}
+\end{tabular}%
+}
 \end{table}
 \end{document}
