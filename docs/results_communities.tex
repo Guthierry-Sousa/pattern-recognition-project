@@ -1,0 +1,66 @@
+
+\documentclass[12pt,a4paper]{article}
+
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[brazil]{babel}
+\usepackage{geometry}
+\usepackage{booktabs}
+\usepackage{graphicx}
+\usepackage{float}
+\usepackage{hyperref}
+\usepackage{enumitem}
+
+\geometry{margin=2.5cm}
+\hypersetup{
+    colorlinks=true,
+    linkcolor=blue,
+    urlcolor=blue,
+    citecolor=blue
+}
+
+\title{Resultados por dataset}
+\author{Reconhecimento de Padrões}
+\date{\today}
+
+\begin{document}
+
+\maketitle
+
+\begin{table}[htbp]
+\centering
+\small
+\caption{Comparação dos algoritmos de detecção de comunidades.}
+\label{tab:resultados-comunidades}
+\begin{tabular}{lccc}
+\toprule
+\textbf{Métrica} & \textbf{Louvain} & \textbf{Leiden} & \textbf{Label Propagation} \\
+\midrule
+Tempo (s) & \textbf{2,987} & 18,439 & 3,544 \\
+Nº de comunidades & 23 & 21 & 38 \\
+Maior comunidade (\%) & 24,0 & 23,5 & 56,9 \\
+Modularidade & 0,635 & \textbf{0,637} & 0,552 \\
+NMI & 0,087 & 0,087 & \textbf{0,128} \\
+ARI & 0,013 & 0,012 & \textbf{0,115} \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[htbp]
+\centering
+\small
+\caption{Caracterização das comunidades associadas ao discurso de ódio.}
+\label{tab:comunidades-hateful}
+\begin{tabular}{lccc}
+\toprule
+\textbf{Métrica} & \textbf{Louvain} & \textbf{Leiden} & \textbf{Label Propagation} \\
+\midrule
+Proporção da rede (\%) & 6,23 & 5,90 & 3,84 \\
+Hateful capturados (\%) & \textbf{78,13} & 77,39 & 72,61 \\
+Taxa de hateful (\%) & 42,59 & 43,58 & \textbf{49,25} \\
+Conductance & 0,146 & 0,141 & \textbf{0,126} \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\end{document}
